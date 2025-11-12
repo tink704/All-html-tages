@@ -1,0 +1,192 @@
+<!DOCTYPE html> <!-- Tells browser this is an HTML5 document -->
+<html lang="en"> <!-- Root element; sets language to English -->
+<head>
+  <meta charset="UTF-8"> <!-- Character encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes site mobile-friendly -->
+  <meta name="description" content="All HTML Tags Example"> <!-- Description for SEO -->
+  <title>All HTML Tags Explained</title> <!-- Page title shown on browser tab -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.5; }
+    section { margin-bottom: 40px; }
+    table, th, td { border: 1px solid #333; border-collapse: collapse; padding: 5px; }
+    img { max-width: 200px; display: block; margin-top: 10px; }
+    nav a { margin: 0 10px; text-decoration: none; color: blue; }
+  </style>
+</head>
+
+<body> <!-- Main visible content starts here -->
+
+<header> <!-- Header of page -->
+  <h1>All HTML Tags Demo</h1> <!-- Main heading -->
+  <nav> <!-- Navigation menu -->
+    <a href="#text">Text</a>
+    <a href="#lists">Lists</a>
+    <a href="#tables">Tables</a>
+    <a href="#forms">Forms</a>
+    <a href="#media">Media</a>
+    <a href="#semantic">Semantic</a>
+  </nav>
+</header>
+
+<hr> <!-- Horizontal line -->
+
+<!-- ================= Text Formatting Section ================= -->
+<section id="text"> <!-- Section with ID -->
+  <h2>Text Formatting</h2>
+  <p>This is a <b>bold</b>, <strong>strong</strong>, <i>italic</i>, <em>emphasized</em>,
+     <mark>highlighted</mark>, <u>underlined</u>, <del>deleted</del>, and <ins>inserted</ins> text.</p>
+
+  <p>Superscript: X<sup>2</sup>, Subscript: H<sub>2</sub>O</p>
+
+  <blockquote cite="https://example.com">This is a blockquote example.</blockquote> <!-- Long quote -->
+  <q>This is an inline quote.</q> <!-- Short inline quote -->
+  <p><abbr title="HyperText Markup Language">HTML</abbr> is fun!</p> <!-- Abbreviation -->
+  <code>&lt;div&gt;This is code&lt;/div&gt;</code> <!-- Displays code text -->
+  <pre>
+function greet() {
+  console.log("Hello!");
+}
+  </pre> <!-- Preserves spaces and line breaks -->
+</section>
+
+<!-- ================= Lists Section ================= -->
+<section id="lists">
+  <h2>Lists</h2>
+  <h3>Unordered List</h3>
+  <ul> <!-- Bulleted list -->
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Cherry</li>
+  </ul>
+
+  <h3>Ordered List</h3>
+  <ol> <!-- Numbered list -->
+    <li>First</li>
+    <li>Second</li>
+    <li>Third</li>
+  </ol>
+
+  <h3>Definition List</h3>
+  <dl> <!-- Term and definition -->
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+  </dl>
+</section>
+
+<!-- ================= Tables Section ================= -->
+<section id="tables">
+  <h2>Tables</h2>
+  <table>
+    <caption>Sample Table</caption> <!-- Table title -->
+    <thead> <!-- Table header -->
+      <tr><th>Name</th><th>Age</th><th>Country</th></tr>
+    </thead>
+    <tbody> <!-- Table body -->
+      <tr><td>John</td><td>25</td><td>USA</td></tr>
+      <tr><td>Maria</td><td>30</td><td>Spain</td></tr>
+    </tbody>
+    <tfoot> <!-- Table footer -->
+      <tr><td colspan="3">Footer info</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<!-- ================= Forms Section ================= -->
+<section id="forms">
+  <h2>Forms and Inputs</h2>
+  <form action="#" method="post"> <!-- Form container -->
+    <label for="text">Text Input:</label>
+    <input type="text" id="text" name="text"><br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Number:</label>
+    <input type="number" name="age" min="0" max="100"><br><br>
+
+    <label>Date:</label>
+    <input type="date" name="date"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female<br><br>
+
+    <label>Subscribe:</label>
+    <input type="checkbox" name="subscribe" checked> Yes<br><br>
+
+    <label>Range:</label>
+    <input type="range" min="0" max="10"><br><br>
+
+    <label>Country:</label>
+    <select name="country"> <!-- Dropdown -->
+      <option>USA</option>
+      <option>Ethiopia</option>
+      <option>Japan</option>
+    </select><br><br>
+
+    <label>Textarea:</label><br>
+    <textarea rows="4" cols="30">Write something...</textarea><br><br>
+
+    <button type="submit">Submit</button>
+    <input type="reset" value="Reset">
+  </form>
+</section>
+
+<!-- ================= Media Section ================= -->
+<section id="media">
+  <h2>Media Elements</h2>
+  <img src="https://via.placeholder.com/200" alt="Placeholder Image"> <!-- Image -->
+  <figure> <!-- Image with caption -->
+    <img src="https://via.placeholder.com/150" alt="Example">
+    <figcaption>Figure caption text</figcaption>
+  </figure>
+
+  <audio controls> <!-- Audio player -->
+    <source src="example.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+
+  <video width="320" height="240" controls> <!-- Video player -->
+    <source src="example.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <iframe src="https://www.example.com" width="300" height="200" title="Example iframe"></iframe> <!-- Embedded site -->
+</section>
+
+<!-- ================= Semantic Section ================= -->
+<section id="semantic">
+  <h2>Semantic Elements</h2>
+  <article> <!-- Self-contained content -->
+    <h3>Article Title</h3>
+    <p>This is an article inside a section.</p>
+  </article>
+
+  <aside> <!-- Side info -->
+    <h4>Aside Info</h4>
+    <p>Additional information here.</p>
+  </aside>
+
+  <details> <!-- Expandable content -->
+    <summary>More Info</summary>
+    <p>This is hidden text inside details.</p>
+  </details>
+
+  <figure>
+    <img src="https://via.placeholder.com/100" alt="Small image">
+    <figcaption>Caption under image</figcaption>
+  </figure>
+
+  <footer> <!-- Footer of the page -->
+    <p>&copy; 2025 HTML Demo. <small>All rights reserved.</small></p>
+    <address>Contact: <a href="mailto:test@example.com">test@example.com</a></address>
+  </footer>
+</section>
+
+</body>
+</html>
